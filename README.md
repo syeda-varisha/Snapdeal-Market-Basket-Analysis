@@ -1,46 +1,43 @@
-# Snapdeal Market Basket Analysis with Python
+# Snapdeal Customer Behaviour & Segmentation Analysis | Python
 
-## 1. Project Overview
+## Project Overview
 
-This project analyzes customer purchasing behaviour using Python to understand shopping preferences, product category selections, browsing patterns, cart abandonment, customer satisfaction, and personalized recommendation preferences.
+This project focuses on analysing customer behaviour, shopping preferences, satisfaction levels, and purchasing patterns using Python. The objective is to understand customer segments, identify areas of dissatisfaction, and generate actionable business recommendations for Snapdeal.
 
-It also applies customer segmentation techniques to identify different customer groups and derive actionable business insights.
+Originally undertaken as a Market Basket Analysis assignment, the project was adapted to customer behaviour and segmentation analysis based on the available survey dataset.
 
-**Interactive Dashboard:** 
+## Dashboard
+
+Explore the interactive Snapdeal Customer Insights Dashboard:
+
 [Open Snapdeal Customer Insights Dashboard](https://syeda-varisha.github.io/Snapdeal-Market-Basket-Analysis/snapdeal_customer_insights_dashboard.html)
 
-## 2. Objectives
+## Project Objectives
 
-- Analyze customer purchasing patterns and preferences.
-- Identify popular product categories and category combinations.
-- Explore purchasing behaviour across customer demographics.
-- Segment customers based on purchasing behaviour and satisfaction.
-- Understand browsing patterns and cart abandonment factors.
-- Evaluate customer feedback on personalized recommendations.
-- Provide data-driven recommendations to improve customer engagement.
+- Analyse customer demographics and shopping behaviour.
+- Understand shopping frequency and category preferences.
+- Identify factors contributing to cart abandonment.
+- Analyse customer satisfaction and recommendation trust.
+- Perform customer segmentation using K-Means clustering.
+- Develop actionable business recommendations.
 
-## 3. Dataset Description
+## Dataset Description
 
-The project uses the Snapdeal customer behaviour dataset provided for the assignment.
+The analysis was performed using a customer survey dataset containing 800 records and 24 columns.
 
-| Dataset Details | Value |
-|---|---:|
-| Original Records | 800 |
-| Original Columns | 24 |
-| Records Retained After Cleaning | 689 |
-| Records Excluded | 111 |
-| Final Missing Values | 0 |
+The dataset includes information related to:
+- Customer demographics
+- Shopping frequency and preferences
+- Product category selections
+- Cart abandonment reasons
+- Shopping satisfaction
+- Personalized recommendations and customer feedback
 
-**Dataset Features:**
-- Customer demographics: Age and Gender.
-- Purchase frequency and selected product categories.
-- Browsing frequency and product search methods.
-- Add-to-cart and cart completion behaviour.
-- Cart abandonment factors.
-- Customer reviews and recommendation preferences.
-- Shopping satisfaction and improvement areas.
+After data cleaning and removing 111 records with age values below 12, 689 records were retained for analysis.
 
-## 4. Tools & Technologies
+**Note:** The dataset contains survey responses rather than actual transaction-level purchase records. Therefore, the project focuses on customer behaviour and segmentation rather than actual product association rule mining.
+
+## Tools & Technologies
 
 - Python
 - Pandas
@@ -48,86 +45,76 @@ The project uses the Snapdeal customer behaviour dataset provided for the assign
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook / Google Colab
+- Plotly
+- Jupyter Notebook
 
-## 5. Project Workflow
+## Project Workflow
 
-1. Data Cleaning and Preparation
-2. Descriptive Customer Behaviour Analysis
-3. Customer Segmentation and Profiling
-4. Recommendation and Review Insights
-5. Data Visualization and Dashboard Development
-6. Business Recommendations
+1. Data loading and inspection
+2. Data cleaning and preprocessing
+3. Exploratory data analysis
+4. Customer shopping behaviour analysis
+5. Customer segmentation using K-Means clustering
+6. Customer satisfaction and recommendation analysis
+7. Data visualization and dashboard development
+8. Business insights and recommendations
 
-## 6. Key Analysis & Findings
+## Key Analysis & Findings
 
-**Customer Demographics**
-- Average customer age: 40.72 years.
-- Customer age range: 12–67 years.
-- Gender distribution was relatively balanced across the four recorded categories.
+- **Shopping Frequency:** 147 customers (21.3%) reported shopping multiple times a week.
+- **Popular Categories:** Clothing & Fashion received 403 selections, followed by Beauty & Personal Care with 353 selections.
+- **Cart Abandonment:** Better prices elsewhere (180 responses) and high shipping costs (169 responses) were the leading reasons for cart abandonment.
+- **Customer Satisfaction:** Average shopping satisfaction was 3.00 out of 5.
+- **Recommendation Trust:** Only 38.03% of customers showed high trust in personalized recommendations.
+- **Recommendation Effectiveness:** The correlation between recommendation helpfulness and shopping satisfaction was very weak (0.0321).
 
-**Purchase Behaviour**
-- 21.3% of customers reported purchasing multiple times a week.
-- Clothing & Fashion was the most selected category, with 403 selections.
-- Beauty & Personal Care followed with 353 selections.
-- Others recorded 346 selections.
+## Customer Segmentation
 
-**Browsing & Cart Abandonment**
-- 26.1% cited finding a better price elsewhere as a cart abandonment factor.
-- 24.5% cited high shipping costs.
-- 26.1% browsed products a few times a month.
+K-Means clustering was used to segment customers based on their shopping behaviour and other relevant characteristics.
 
-**Customer Satisfaction**
-- Average shopping satisfaction: 3.00/5.
-- Average rating accuracy: 3.00/5.
+The analysis identified three broad customer segments:
 
-**Personalized Recommendations**
-- 35.41% reported not engaging with personalized recommendations.
-- 38.03% showed high recommendation trust.
-- 41.36% showed low recommendation trust.
-- Pearson correlation between recommendation helpfulness and shopping satisfaction: 0.0321.
-
-## 7. Customer Segmentation
-
-### Behaviour-Based Customer Profiles
-
-| Customer Segment | Customers | Share |
+| Customer Segment | Customers | Percentage |
 |---|---:|---:|
-| At-Risk Customers | 429 | 62.26% |
-| Occasional Shoppers | 155 | 22.50% |
-| Frequent Buyers | 105 | 15.24% |
+| At-Risk | 429 | 62.26% |
+| Occasional | 155 | 22.50% |
+| Frequent | 105 | 15.24% |
 
-### K-Means Clustering
+A separate six-cluster K-Means analysis achieved a silhouette score of 0.2102.
 
-K-Means clustering was applied using four survey-based features: shopping satisfaction, recommendation helpfulness, personalized recommendation rating, and rating accuracy.
+The largest cluster consisted of Moderately Satisfied, Low Trust customers, with 135 customers (19.59%).
 
-- Number of clusters selected: 6
-- Highest silhouette score: 0.2102
-- Largest cluster: Moderately Satisfied, Low Trust (135 customers; 19.59%).
-- Highly Satisfied Customers: 127 (18.43%), with an average satisfaction score of 4.45/5.
-- Dissatisfied Customers: 103 (14.95%), with an average satisfaction score of 1.83/5.
+## Business Recommendations
 
-## 8. Business Recommendations
+- Offer competitive pricing and targeted discounts to reduce cart abandonment.
+- Review shipping charges and introduce free-shipping incentives where feasible.
+- Improve personalized recommendations based on customer preferences.
+- Focus on retaining at-risk customers through targeted engagement campaigns.
+- Improve the overall shopping experience using customer feedback.
 
-- **Improve Pricing Competitiveness:** Review pricing and promotional offers, as 26.1% cited better prices elsewhere.
-- **Optimize Shipping Costs:** Introduce shipping offers and transparent delivery charges to address the 24.5% citing high shipping costs.
-- **Strengthen Customer Retention:** Focus on the 62.26% classified as at-risk through targeted offers and improved shopping experiences.
-- **Improve Recommendations:** Focus on relevance and personalization, as 35.41% do not engage with recommendations.
-- **Build Customer Loyalty:** Offer loyalty rewards and exclusive promotions to frequent buyers.
+## Dashboard
 
-## 9. Limitations
+Explore the interactive Snapdeal Customer Insights Dashboard:
 
-- The dataset contains customer survey responses rather than product-level transaction records.
-- Product category combinations represent reported customer preferences, not verified products purchased together in individual orders.
-- Traditional transaction-level Market Basket Analysis and association rule mining, such as Apriori, could not be performed with the available data.
-- Repeat purchases and customer loyalty over time cannot be independently verified.
-- The K-Means silhouette score of 0.2102 indicates limited separation between clusters, so the segments should be interpreted as exploratory.
-- 111 records with age below 12 were excluded during data cleaning.
+[Open Snapdeal Customer Insights Dashboard](https://syeda-varisha.github.io/Snapdeal-Market-Basket-Analysis/snapdeal_customer_insights_dashboard.html)
 
-## 10. Conclusion
+## Dataset Disclaimer
 
-This project provides insights into customer purchasing behaviour, product category preferences, browsing patterns, cart abandonment, shopping satisfaction, and recommendation engagement.
+The dataset used in this project is not included in this repository due to data ownership and redistribution considerations.
 
-Customer segmentation highlights opportunities to improve retention and personalize marketing strategies. The findings also identify pricing, shipping costs, and recommendation relevance as areas for improvement.
+The dataset was obtained from an external publicly available source. I do not own the original dataset or claim ownership of the data. All rights and ownership of the original dataset remain with its respective owner.
 
-The analysis demonstrates how Python-based data analysis and visualization can support more informed customer experience and marketing decisions.
+However, the data cleaning, analysis, customer segmentation, visualizations, dashboard development, and overall project implementation were carried out by me as part of this project.
+
+## Limitations
+
+- The dataset is based on survey responses and does not contain actual transaction-level purchase records.
+- The analysis reflects the information available in the dataset.
+- Customer preferences and reported behaviour may not always represent actual purchasing behaviour.
+- Actual product-level market basket analysis and association rule mining could not be performed due to the absence of transaction-level data.
+
+## Conclusion
+
+This project provided insights into customer shopping behaviour, satisfaction, preferences, and segmentation. The findings highlight opportunities to improve customer retention, reduce cart abandonment, and enhance the overall shopping experience.
+
+The project demonstrates the practical application of Python, data analysis, machine learning, and dashboard development to derive meaningful business insights.
