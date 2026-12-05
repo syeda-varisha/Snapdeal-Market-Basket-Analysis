@@ -6,7 +6,8 @@ This project analyzes customer purchasing behaviour using Python to understand s
 
 It also applies customer segmentation techniques to identify different customer groups and derive actionable business insights.
 
-**Interactive Dashboard:** [View Customer Insights Dashboard](snapdeal_customer_insights_dashboard.html)
+**Interactive Dashboard:** 
+[Open Snapdeal Customer Insights Dashboard](https://YOUR-USERNAME.github.io/Snapdeal-Market-Basket-Analysis/snapdeal_customer_insights_dashboard.html)
 
 ## 2. Objectives
 
