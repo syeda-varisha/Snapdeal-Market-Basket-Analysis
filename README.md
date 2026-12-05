@@ -92,12 +92,6 @@ The largest cluster consisted of Moderately Satisfied, Low Trust customers, with
 - Focus on retaining at-risk customers through targeted engagement campaigns.
 - Improve the overall shopping experience using customer feedback.
 
-## Dashboard
-
-Explore the interactive Snapdeal Customer Insights Dashboard:
-
-[Open Snapdeal Customer Insights Dashboard](https://syeda-varisha.github.io/Snapdeal-Market-Basket-Analysis/snapdeal_customer_insights_dashboard.html)
-
 ## Dataset Disclaimer
 
 The dataset used in this project is not included in this repository due to data ownership and redistribution considerations.
